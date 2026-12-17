@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "garden": {
+      "width": 12, "height": 12, "maxColors": 4, "padding": 1,
+      "palette": {"K":"#231D35","L":"#95DD72","S":"#3E9968","T":"#F58B58"},
+      "background": "#E4E1D7"
+    }
+  }
+}
